@@ -1,7 +1,7 @@
 function App() {
   return (
     <div>
-      <h1>CI/CD Demo</h1>
+      <h1>CI/CD Demos</h1>
     </div>
   );
 }
